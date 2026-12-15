@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d0b">
+<meta name="theme-color" content="#050807">
 <meta name="description" content="Subir Sutradhar — IT operations professional building practical data analytics, Python and AI automation solutions.">
 <title>Subir Sutradhar — Data, Systems & Practical Engineering</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +28,55 @@ footer{padding:25px 0;color:#65766a;font:10px var(--mono)}.footer-inner{display:
 @media(max-width:850px){.wrap{width:min(var(--max),calc(100% - 38px))}.hero{grid-template-columns:1fr;min-height:auto;padding:76px 0 62px;gap:25px}.hero-art{min-height:350px}.terminal{max-width:560px}.hero-note{right:5%}.about-grid{gap:32px}.skills-grid{grid-template-columns:repeat(2,1fr)}.project.featured{grid-template-columns:1fr}.feature-visual{max-width:440px;width:100%}.sectiontop{gap:20px}.section-intro{max-width:310px}}
 @media(max-width:600px){.wrap{width:calc(100% - 34px)}.nav{height:64px}.navlinks{display:none}.availability{display:none}.navcontact{padding:9px 11px}.hero{padding-top:65px}h1{font-size:clamp(42px,12vw,68px)}.intro{font-size:13px}.hero-actions{gap:15px;flex-wrap:wrap}.hero-art{min-height:290px}.terminal{transform:none}.terminal-body{padding:18px 15px;font-size:10px;min-height:265px}.terminal-top{height:38px}.hero-note{font-size:8px}.sectiontop{display:block;margin-bottom:33px}.section-intro{margin-top:16px}.section-title{font-size:clamp(35px,10vw,48px)}section{padding:74px 0}.about-grid{grid-template-columns:1fr}.fact{min-height:108px;padding:16px}.project-grid{grid-template-columns:1fr}.project,.project.featured{grid-column:auto;min-height:275px;padding:22px}.project.featured h3{font-size:27px}.project h3{font-size:23px}.project-bottom{align-items:flex-start;flex-direction:column}.skills-grid{gap:8px}.skillbox{padding:15px;min-height:170px}.skillbox h3{font-size:18px}.path{grid-template-columns:1fr;gap:7px}.contact-panel{grid-template-columns:1fr;gap:22px}.contact-panel h2{font-size:clamp(42px,12vw,58px)}.contact-buttons{flex-direction:row;flex-wrap:wrap}.contact-buttons a{flex:1;min-width:140px}.footer-inner{display:block}.footer-inner span{display:block;margin:5px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* HACKER / OPERATOR CONSOLE ART DIRECTION */
+:root{--bg:#050807;--panel:#09110d;--panel2:#0d1912;--ink:#e8f5eb;--muted:#82978a;--line:#1d3828;--green:#c2ff38;--green2:#55f28c;--cyan:#48f0d2;--amber:#ffc857;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Sans",Arial,sans-serif}
+body{background-color:#050807;background-image:linear-gradient(rgba(105,255,146,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(105,255,146,.035) 1px,transparent 1px);background-size:32px 32px}
+body:after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.13;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(190,255,210,.08) 4px,transparent 5px);mix-blend-mode:screen}
+body:before{background:radial-gradient(ellipse at 75% 14%,#1b663744,transparent 38%),radial-gradient(ellipse at 8% 60%,#064f4830,transparent 35%),linear-gradient(90deg,transparent 49.9%,#5bff9a08 50%,transparent 50.1%)}
+header{background:rgba(4,9,6,.92);border-bottom:1px solid #23442e}
+.wordmark{font-size:16px;letter-spacing:-.12em}.wordmark:before{content:"[ ";color:#6d8d75}.wordmark:after{content:" ]";color:#6d8d75}
+.navcontact{border-color:#4c813b;box-shadow:inset 0 0 15px #b6ff4a0b}
+.hero{min-height:720px;padding-top:90px}
+.hero-copy{padding-left:20px;border-left:1px solid #2e5538}
+.eyebrow{font-size:10px;letter-spacing:.17em}.eyebrow:after{content:"[ SESSION: OPEN ]";color:var(--amber);font-size:9px;margin-left:10px}
+h1{font-size:clamp(48px,6.8vw,82px);letter-spacing:-.105em;text-shadow:0 0 30px #9cff3514}
+h1 em{color:var(--green);text-shadow:0 0 18px #b6ff4a66,0 0 55px #b6ff4a22}
+.intro{max-width:560px;color:#a5b9aa}
+.terminal{border-color:#3b7046;background:linear-gradient(145deg,#07100a,#030705 75%);box-shadow:0 30px 90px #000,0 0 0 1px #a6ff3810,0 0 65px #4bff7710}
+.terminal-top{background:#0b170e;color:#93a995}
+.terminal-lights i:first-child{background:#c2ff38;box-shadow:0 0 9px #c2ff38}
+.terminal-body{background-image:linear-gradient(90deg,#6cff8b08 1px,transparent 1px);background-size:24px 100%}
+.prompt{color:#c2ff38;text-shadow:0 0 8px #c2ff3866}
+.output{color:#8ca995}.output strong{color:#48f0d2}
+.terminal-status{color:#78917e}
+.hero-art:before,.hero-art:after{position:absolute;content:"";pointer-events:none}
+.hero-art:before{width:88%;height:88%;border:1px dashed #3b704633;border-radius:50%;animation:spin 38s linear infinite}
+.hero-art:after{width:78%;height:78%;border:1px solid #49efad14;transform:rotate(35deg)}
+.hero-note{background:#07100a;border:1px solid #2d5236;padding:7px 10px;color:#9cb5a0}
+.strip{background:#070e09;border-color:#1d3828}
+.marquee b{color:var(--cyan)}
+section{border-color:#1d3828}
+.section-index{color:var(--green)}
+.section-title{letter-spacing:-.1em}
+.fact,.skillbox{background:linear-gradient(145deg,#0a140e,#070c09);border-color:#203d2a}
+.fact strong{color:var(--green)}
+.work-section{background:#070d09}
+.project{background:linear-gradient(145deg,#0b160f,#080e0a);border-color:#23442e}
+.project:hover{border-color:#a1e94c;box-shadow:0 16px 45px #0008,0 0 25px #8cff3710}
+.project.featured{background:linear-gradient(110deg,#102017,#08100b)}
+.project-tags span{border-color:#31533a;color:#a7c1aa}
+.feature-visual{background:#040906;border-color:#47774b;box-shadow:inset 0 0 35px #5dff7510}
+.bars i{background:linear-gradient(0deg,#167b4c,#c2ff38);filter:drop-shadow(0 0 5px #83ff4b55)}
+.contact-panel{background:linear-gradient(115deg,#102117,#08110b);border-color:#4b7948;box-shadow:0 0 55px #51ff6810}
+.contact-panel:after{content:"ACCESS / OPEN TO OPPORTUNITIES";color:#c2ff3825}
+.contact-buttons a{border-color:#416b47}
+footer{border-top:1px solid #1d3828;background:#040705}
+.button{box-shadow:0 0 22px #b6ff4a1c}
+.button:hover{box-shadow:0 0 28px #b6ff4a55}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:600px){.hero-copy{padding-left:13px}.eyebrow:after{display:none}.hero{min-height:0}.hero-art:before{width:100%;height:100%}}
+
 </style>
 </head>
 <body>
@@ -36,8 +85,8 @@ footer{padding:25px 0;color:#65766a;font:10px var(--mono)}.footer-inner{display:
 <main id="top">
 <div class="wrap hero">
  <div class="hero-copy">
-  <div class="eyebrow mono">Guwahati, India&nbsp; / &nbsp;SYSTEMS · DATA · CODE</div>
-  <h1>I break down<br>systems. I build<br><em>solutions.</em></h1>
+  <div class="eyebrow mono">ROOTED IN CURIOSITY&nbsp; / &nbsp;GUWAHATI, INDIA</div>
+  <h1>Think like a<br><em>hacker.</em><br>Build like an engineer.</h1>
   <p class="intro">I'm Subir Sutradhar. A systems-minded IT professional with 10+ years in technical operations, now building with Python, data and applied AI. I like getting under the hood, tracing problems to their source, and turning messy workflows into tools people can actually use.</p>
   <div class="hero-actions"><a class="button" href="#work">EXPLORE SELECTED WORK <span>↘</span></a><a class="underlink" href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">CONNECT ON LINKEDIN ↗</a></div>
  </div>

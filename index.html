@@ -77,39 +77,126 @@ footer{border-top:1px solid #1d3828;background:#040705}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:600px){.hero-copy{padding-left:13px}.eyebrow:after{display:none}.hero{min-height:0}.hero-art:before{width:100%;height:100%}}
 
+
+/* FINISHED SITE CHROME + HERO COMPOSITION */
+html{scroll-padding-top:90px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(4,9,6,.94);backdrop-filter:blur(18px);border-bottom:1px solid #294532;box-shadow:0 8px 28px #0005}
+.site-header:before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--green),var(--cyan),transparent);opacity:.8}
+.site-header .nav{height:82px;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;min-width:230px}
+.brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1px solid #6a9d48;color:var(--green);font:700 19px var(--mono);box-shadow:inset 0 0 18px #b6ff4a12,0 0 16px #b6ff4a0b}
+.brand-mark span{color:var(--cyan)}
+.brand-copy{display:flex;flex-direction:column;gap:3px}
+.brand-copy strong{font:600 11px var(--mono);letter-spacing:.08em;color:#e8f5eb}
+.brand-copy small{font:8px var(--mono);letter-spacing:.1em;color:#78917e}
+.site-header .navlinks{gap:25px;flex:1;justify-content:center}
+.site-header .navlinks a{font:9px var(--mono);letter-spacing:.1em;color:#a8b9ad;padding:9px 0;position:relative}
+.site-header .navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--green);transition:right .25s}
+.site-header .navlinks a:hover{color:var(--green)}
+.site-header .navlinks a:hover:after{right:0}
+.site-header .navright{gap:19px}
+.site-header .availability{font-size:8px;white-space:nowrap}
+.site-header .navcontact{display:flex;align-items:center;gap:15px;padding:12px 15px;font-size:9px;letter-spacing:.08em}
+.hero-section{position:relative;overflow:hidden;border-bottom:1px solid #1d3828;background:radial-gradient(ellipse at 78% 45%,#0b2818aa,transparent 42%),linear-gradient(110deg,#050907,#07100a 60%,#050907)}
+.hero-section:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(90deg,transparent 0 49.95%,#69ff8d16 50%,transparent 50.05%),linear-gradient(0deg,transparent 0 49.95%,#69ff8d10 50%,transparent 50.05%);background-size:80px 80px}
+.hero{min-height:690px;padding:92px 0 86px;grid-template-columns:1.08fr .92fr;gap:38px}
+.hero-copy{border:0;padding:0;max-width:660px}
+.hero-kicker{display:flex;align-items:center;gap:10px;color:#9cb4a1;font:9px var(--mono);letter-spacing:.13em}
+.hero-kicker i{height:12px;width:1px;background:#42644a;margin:0 3px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 1.8s infinite}
+.hero-pretitle{color:var(--cyan);font-size:10px;letter-spacing:.18em;margin:40px 0 16px}
+.hero h1{font-size:clamp(43px,5.3vw,72px);line-height:1.13;letter-spacing:-.09em;margin:0 0 22px;max-width:700px}
+.hero h1 em{color:var(--green);font-style:normal}
+.hero-role{font:10px var(--mono);letter-spacing:.09em;color:#a7c2ad;margin:0 0 19px}
+.hero-role b{color:var(--green);font-weight:400;padding:0 5px}
+.hero .intro{font-size:14px;line-height:1.9;max-width:540px;margin:0;color:#a7b8ab}
+.hero-actions{gap:25px;margin-top:30px}
+.hero .button{font-size:9px;padding:15px 18px;letter-spacing:.08em}
+.hero-secondary{font:9px var(--mono);letter-spacing:.08em;color:#a9c5b0;padding:10px 0;border-bottom:1px solid #426b4a;transition:.2s}
+.hero-secondary span{color:var(--cyan);padding-left:8px}
+.hero-secondary:hover{color:var(--green);border-color:var(--green)}
+.hero-proof{display:flex;align-items:center;gap:22px;margin-top:48px;padding-top:22px;border-top:1px solid #24412c;max-width:520px}
+.hero-proof span{display:flex;flex-direction:column;gap:3px}
+.hero-proof strong{font:600 14px var(--mono);color:var(--green)}
+.hero-proof small{font:8px var(--mono);letter-spacing:.1em;color:#82978a}
+.hero-proof>i{height:25px;width:1px;background:#31503a}
+.hero-art{min-height:440px;isolation:isolate}
+.hero-orbit{position:absolute;border:1px solid #55e88b18;pointer-events:none;z-index:-1}
+.orbit-one{width:430px;height:430px;border-radius:50%;border-style:dashed;animation:spin 55s linear infinite}
+.orbit-two{width:350px;height:350px;transform:rotate(45deg);border-color:#4bf0d215}
+.hero-art .terminal{max-width:475px;transform:none;animation:terminalFloat 8s ease-in-out infinite}
+.terminal-top{height:44px}
+.terminal-live{color:var(--green)}
+.terminal-body{min-height:310px;padding:24px 26px;font-size:11px;line-height:2.05}
+.terminal-comment{color:#63836d;font-style:italic;margin:4px 0}
+.terminal-output-name{font:600 20px var(--mono);color:#e7f4e9;padding:0 0 7px 16px}
+.terminal-key{color:var(--cyan)}
+.terminal-success{color:var(--green);padding-top:5px}
+.hero-stamp{position:absolute;right:-1%;bottom:8%;display:flex;align-items:center;gap:9px;transform:rotate(-7deg);background:#08120b;border:1px solid #426b43;padding:9px 12px;box-shadow:0 8px 25px #0008}
+.hero-stamp>span{font:700 22px var(--mono);color:var(--green)}
+.hero-stamp small{font:8px/1.5 var(--mono);letter-spacing:.1em;color:#a8b9aa}
+.hero-note{right:0;bottom:-2%;font-size:8px;letter-spacing:.12em}
+.site-footer{padding:0;background:#030604;border-top:1px solid #31503a;color:#8ba091}
+.footer-main{display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:45px;padding:55px 0 45px}
+.footer-brand{min-width:0}
+.footer-identity p{font-size:12px;line-height:1.8;color:#819486;margin:19px 0 0}
+.footer-label{font:9px var(--mono);letter-spacing:.15em;color:var(--green);margin:6px 0 17px}
+.footer-links{display:flex;flex-direction:column;align-items:flex-start;gap:11px}
+.footer-links a{font:10px var(--mono);color:#9aada0;transition:.2s}
+.footer-links a:hover{color:var(--green);transform:translateX(3px)}
+.footer-top{align-self:start;display:flex;align-items:center;gap:10px;color:var(--green);border:1px solid #3d6143;padding:10px 12px;transition:.2s}
+.footer-top:hover{background:var(--green);color:#071009}
+.footer-top span{font-size:18px}.footer-top small{font:8px/1.5 var(--mono);letter-spacing:.08em}
+.footer-bottom{border-top:1px solid #1c3022;padding:17px 0 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font:8px var(--mono);letter-spacing:.09em;color:#63766a}
+.footer-credit strong{color:#c4d5c8;font-weight:500}
+.footer-location b{color:var(--green);font-size:7px;padding-left:5px}
+@media(max-width:900px){.site-header .nav{gap:16px}.brand{min-width:190px}.site-header .navlinks{gap:15px}.site-header .navlinks a{font-size:8px}.site-header .availability{display:none}.hero{gap:20px}.hero h1{font-size:clamp(42px,6vw,62px)}.footer-main{gap:25px;grid-template-columns:1.3fr 1fr 1fr auto}}
+@media(max-width:650px){.site-header .nav{height:auto;min-height:72px;flex-wrap:wrap;padding:12px 0;gap:10px}.brand{min-width:0}.brand-mark{width:35px;height:35px}.brand-copy strong{font-size:10px}.brand-copy small{font-size:7px}.site-header .navlinks{order:3;flex-basis:100%;justify-content:space-between;gap:10px;padding:8px 0 1px;border-top:1px solid #1e3425}.site-header .navlinks a{font-size:8px}.site-header .navright{margin-left:auto}.site-header .navcontact{padding:10px 11px}.hero{padding:64px 0 68px;min-height:0;grid-template-columns:1fr;gap:26px}.hero-pretitle{margin-top:28px}.hero h1{font-size:clamp(39px,10vw,58px);line-height:1.16}.hero-role{font-size:8px;line-height:1.9}.hero .intro{font-size:13px}.hero-proof{margin-top:32px;gap:14px}.hero-proof small{font-size:7px}.hero-art{min-height:350px;margin:8px 0 10px}.hero-art .terminal{max-width:100%}.terminal-body{min-height:285px;padding:19px 16px;font-size:10px}.orbit-one{width:320px;height:320px}.orbit-two{width:270px;height:270px}.hero-stamp{right:0;bottom:0}.hero-note{bottom:-25px;right:0;font-size:7px}.footer-main{grid-template-columns:1fr 1fr;gap:30px 22px;padding:40px 0 32px}.footer-identity{grid-column:1/-1}.footer-top{justify-self:start}.footer-bottom{font-size:7px;gap:9px}.footer-location{width:100%}}
+@media(prefers-reduced-motion:reduce){.orbit-one{animation:none}}
+
 </style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<header><div class="wrap nav"><a class="wordmark" href="#top">SUBIR<span>.</span></a><nav class="navlinks"><a href="#about">About</a><a href="#work">Selected work</a><a href="#skills">Capabilities</a><a href="#journey">Journey</a></nav><div class="navright"><span class="availability"><i class="dot"></i> Open to opportunities</span><a class="navcontact" href="#contact">LET'S TALK ↗</a></div></div></header>
+<header class="site-header"><div class="wrap nav">
+ <a class="brand" href="#top" aria-label="Subir Sutradhar home"><span class="brand-mark">S<span>/</span></span><span class="brand-copy"><strong>SUBIR SUTRADHAR</strong><small>IT SYSTEMS · DATA · PYTHON</small></span></a>
+ <nav class="navlinks" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#work">PROJECTS</a><a href="#skills">SKILLS</a><a href="#journey">EXPERIENCE</a></nav>
+ <div class="navright"><span class="availability"><i class="dot"></i> OPEN TO WORK</span><a class="navcontact" href="#contact">CONTACT <span>↗</span></a></div>
+ </div></header>
 <main id="top">
-<div class="wrap hero">
+<section class="hero-section" id="home"><div class="wrap hero">
  <div class="hero-copy">
-  <div class="eyebrow mono">ROOTED IN CURIOSITY&nbsp; / &nbsp;GUWAHATI, INDIA</div>
-  <h1>Think like a<br><em>hacker.</em><br>Build like an engineer.</h1>
-  <p class="intro">I'm Subir Sutradhar. A systems-minded IT professional with 10+ years in technical operations, now building with Python, data and applied AI. I like getting under the hood, tracing problems to their source, and turning messy workflows into tools people can actually use.</p>
-  <div class="hero-actions"><a class="button" href="#work">EXPLORE SELECTED WORK <span>↘</span></a><a class="underlink" href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">CONNECT ON LINKEDIN ↗</a></div>
+  <div class="hero-kicker"><span class="live-dot"></span><span>GUWAHATI, INDIA</span><i></i><span>AVAILABLE FOR OPPORTUNITIES</span></div>
+  <p class="hero-pretitle mono">HELLO, I'M SUBIR SUTRADHAR</p>
+  <h1>Curious by nature.<br><em>Hacker by mindset.</em><br>Engineer in practice.</h1>
+  <p class="hero-role">IT OPERATIONS <b>/</b> DATA ANALYTICS <b>/</b> PYTHON & AUTOMATION</p>
+  <p class="intro">I bring 10+ years of experience supporting real-world systems and business operations. Now I'm applying that problem-solving mindset to Python, data and practical AI tools.</p>
+  <div class="hero-actions"><a class="button" href="#work">EXPLORE MY PROJECTS <span>↘</span></a><a class="hero-secondary" href="#contact">LET'S CONNECT <span>↗</span></a></div>
+  <div class="hero-proof"><span><strong>10+</strong><small>YEARS IN IT</small></span><i></i><span><strong>PYTHON</strong><small>BUILDING & TEACHING</small></span><i></i><span><strong>MCA</strong><small>IN PROGRESS</small></span></div>
  </div>
- <div class="hero-art" aria-label="Animated terminal interface">
+ <div class="hero-art" aria-label="Terminal-style profile illustration">
+  <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
   <div class="terminal">
-   <div class="terminal-top"><div class="terminal-lights"><i></i><i></i><i></i></div><span>subir@workstation: ~/portfolio</span><span>● ONLINE</span></div>
+   <div class="terminal-top"><div class="terminal-lights"><i></i><i></i><i></i></div><span>subir@parrot: ~/profile</span><span class="terminal-live">● LIVE</span></div>
    <div class="terminal-body">
+    <div class="terminal-comment"># operator profile</div>
     <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cmd">whoami</span></div>
-    <div class="output">Subir Sutradhar / systems thinker</div>
-    <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cmd">cat focus.txt</span></div>
-    <div class="output">→ IT operations & troubleshooting</div>
-    <div class="output">→ Python / SQL / data workflows</div>
-    <div class="output">→ automation & applied AI</div>
-    <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cmd">find . -name "real_problem"</span></div>
-    <div class="output">Searching systems, data, and processes...</div>
-    <div class="output"><strong>[FOUND]</strong> Understand first. Build second.</div>
-    <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cmd">_</span><span class="cursor"></span></div>
-    <div class="terminal-status"><span>SESSION: ACTIVE</span><span>BUILD / TEST / IMPROVE</span></div>
+    <div class="terminal-output-name">Subir Sutradhar</div>
+    <div class="terminal-comment"># current focus</div>
+    <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cmd">cat skills.json</span></div>
+    <div class="output">{ <span class="terminal-key">"systems"</span>: "IT operations",</div>
+    <div class="output">&nbsp; <span class="terminal-key">"data"</span>: "Python / SQL",</div>
+    <div class="output">&nbsp; <span class="terminal-key">"build"</span>: "automation + AI" }</div>
+    <div class="terminal-comment"># working principle</div>
+    <div class="output terminal-success">[+] Understand. Investigate. Build.</div>
+    <div class="terminal-line"><span class="prompt">subir@parrot</span>:<span style="color:var(--cyan)">~</span>$ <span class="cursor"></span></div>
+    <div class="terminal-status"><span>STATUS: READY</span><span>MODE: BUILD / LEARN</span></div>
    </div>
   </div>
-  <div class="hero-note">NO SHORTCUTS. JUST SYSTEMS THINKING.</div>
+  <div class="hero-stamp"><span>SS</span><small>INDEPENDENT<br>PROBLEM SOLVER</small></div>
+  <div class="hero-note">SYSTEMS THINKING // PRACTICAL EXECUTION</div>
  </div>
-</div>
+</div></section>
 <div class="strip"><div class="marquee"><span>IT OPERATIONS</span><b>✳</b><span>DATA ANALYTICS</span><b>✳</b><span>PYTHON ENGINEERING</span><b>✳</b><span>PROCESS AUTOMATION</span><b>✳</b><span>APPLIED AI</span><b>✳</b><span>BUSINESS-FIRST THINKING</span><b>✳</b><span>IT OPERATIONS</span><b>✳</b><span>DATA ANALYTICS</span><b>✳</b><span>PYTHON ENGINEERING</span><b>✳</b><span>PROCESS AUTOMATION</span><b>✳</b><span>APPLIED AI</span><b>✳</b><span>BUSINESS-FIRST THINKING</span><b>✳</b></div></div>
 <section id="about"><div class="wrap"><div class="sectiontop reveal"><div><div class="section-index">01 / THE PERSON BEHIND THE WORK</div><h2 class="section-title">Experience is my<br>starting point.</h2></div><p class="section-intro">I didn't arrive at technology through buzzwords. I spent years supporting real people, real systems and real business operations. That context shapes how I build today.</p></div>
 <div class="about-grid"><div class="about-text reveal"><p>My foundation is in <strong>IT support and technical operations</strong>: diagnosing issues, working across applications and infrastructure, supporting CRM/ERP workflows, and keeping business processes moving.</p><p>I'm now extending that foundation into <strong>data analytics, Python development and AI-assisted automation</strong>. I like the unglamorous but important work: understanding a dataset, checking its quality, tracing a failure, writing a repeatable process, and explaining what the result actually means.</p><p>Alongside project work, I'm pursuing an MCA and teaching Python to beginners. Both keep me honest: understand the fundamentals, then prove them in practice.</p><div class="pullquote">“Good technology starts with understanding the problem properly.”</div></div>
@@ -133,7 +220,13 @@ footer{border-top:1px solid #1d3828;background:#040705}
 </div></section>
 <section id="contact" style="border-bottom:0;padding-bottom:75px"><div class="wrap"><div class="contact-panel reveal"><div><div class="section-index mono">05 / START A CONVERSATION</div><h2>Let's make<br>work better.</h2><p>I'm open to relevant opportunities in data analytics, data operations, Python automation and technical operations, including remote roles. If my experience fits a problem your team is solving, let's talk.</p></div><div class="contact-buttons"><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YOUTUBE <span>↗</span></a></div></div></div></section>
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> <strong>Subir Sutradhar</strong>. Built with intent.</span><span>Developed by <strong>Subir Sutradhar</strong></span><a class="backtop" href="#top">BACK TO TOP ↑</a></div></footer>
+<footer class="site-footer"><div class="wrap">
+ <div class="footer-main"><div class="footer-identity"><a class="brand footer-brand" href="#top"><span class="brand-mark">S<span>/</span></span><span class="brand-copy"><strong>SUBIR SUTRADHAR</strong><small>IT SYSTEMS · DATA · PYTHON</small></span></a><p>Breaking down complex problems.<br>Building practical, useful solutions.</p></div>
+ <div class="footer-links"><div class="footer-label">EXPLORE</div><a href="#about">About me</a><a href="#work">Selected projects</a><a href="#skills">Technical skills</a><a href="#journey">Experience</a></div>
+ <div class="footer-links"><div class="footer-label">FIND ME ONLINE</div><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YouTube ↗</a><a href="#contact">Get in touch ↗</a></div>
+ <a class="footer-top" href="#top"><span>↑</span><small>BACK TO<br>TOP</small></a></div>
+ <div class="footer-bottom"><span>© <span id="year">2026</span> SUBIR SUTRADHAR. ALL RIGHTS RESERVED.</span><span class="footer-credit">DEVELOPED BY <strong>SUBIR SUTRADHAR</strong></span><span class="footer-location">MADE IN GUWAHATI, INDIA <b>◆</b></span></div>
+ </div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const progress=document.getElementById('progress');

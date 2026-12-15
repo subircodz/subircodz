@@ -268,6 +268,15 @@ a,button{-webkit-tap-highlight-color:transparent}
 .ai-toolbelt>a:hover{color:var(--green)}
 @media(max-width:700px){.ai-intro{grid-template-columns:1fr;gap:12px;padding:23px}.ai-orbit{height:145px;width:145px}.ai-project-grid{grid-template-columns:1fr}.ai-project{min-height:0;padding:21px}.ai-toolbelt{align-items:flex-start;flex-direction:column;gap:14px}}
 @media(prefers-reduced-motion:reduce){.orbit-ring{animation:none}.ai-project,.ai-project:before{transition:none}}
+
+/* HERO SPACING FIX: bring the first-screen content into the visual frame */
+@media(min-width:761px){
+ .hero-section{min-height:0;display:block}
+ .hero{min-height:0;padding:48px 0 54px;align-items:center}
+ .hero-pretitle{margin:22px 0 14px}
+ .hero-proof{margin-top:30px;padding-top:17px}
+ .hero-art{min-height:390px}
+}
 </style>
 </head>
 <body>

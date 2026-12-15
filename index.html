@@ -227,6 +227,47 @@ a,button{-webkit-tap-highlight-color:transparent}
 .project-note a{color:var(--cyan);margin-left:8px}
 .project-note a:hover{color:var(--green)}
 @media(max-width:600px){.project-note a{display:block;margin:8px 0 0}}
+
+/* APPLIED AI SECTION — restrained motion, editorial hierarchy */
+.ai-section{background:linear-gradient(180deg,#080f0b 0%,#060b08 100%);position:relative;overflow:hidden}
+.ai-section:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 14% 30%,#1d57301c,transparent 42%),radial-gradient(ellipse at 88% 75%,#164c4517,transparent 38%)}
+.ai-intro{display:grid;grid-template-columns:210px 1fr;align-items:center;gap:38px;padding:28px 34px;margin-bottom:16px;border:1px solid #294532;background:linear-gradient(110deg,#0c1710,#09110c);position:relative;overflow:hidden}
+.ai-orbit{height:180px;width:180px;position:relative;display:grid;place-items:center;margin:auto}
+.orbit-ring{position:absolute;border:1px solid #6bbd5838;border-radius:50%;inset:8px;animation:spin 24s linear infinite}
+.ring-b{inset:27px;border-style:dashed;border-color:#48f0d244;animation-direction:reverse;animation-duration:32s}
+.orbit-core{width:58px;height:58px;display:grid;place-items:center;border:1px solid #a5db62;color:var(--green);font:600 19px var(--mono);background:#0c1a10;box-shadow:0 0 30px #9eff3920}
+.orbit-node{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.node-a{top:14px;left:80px}.node-b{right:10px;bottom:43px;background:var(--green);box-shadow:0 0 14px var(--green)}.node-c{left:15px;bottom:42px}
+.ai-intro-copy .mono{color:var(--green);font-size:9px;letter-spacing:.16em}
+.ai-intro-copy h3{font:600 clamp(20px,2.6vw,29px)/1.3 var(--mono);letter-spacing:-.055em;margin:13px 0}
+.ai-intro-copy p{font-size:12px;line-height:1.9;color:#9eafa3;max-width:700px;margin:0}
+.ai-principles{display:flex;gap:8px;flex-wrap:wrap;margin-top:19px}
+.ai-principles span,.ai-stack span{font:8px var(--mono);letter-spacing:.07em;color:#a9c4ad;border:1px solid #2b4933;padding:6px 8px}
+.ai-project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.ai-project{background:linear-gradient(145deg,#0b160f,#070d09);border:1px solid #243f2c;padding:25px;min-height:290px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.ai-project:before{content:"";position:absolute;left:0;top:0;width:0;height:2px;background:linear-gradient(90deg,var(--green),var(--cyan));transition:width .45s}
+.ai-project:hover{transform:translateY(-5px);border-color:#6d9e56;box-shadow:0 18px 45px #0007,0 0 24px #9cff3710}
+.ai-project:hover:before{width:100%}
+.ai-card-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ai-label{font:8px var(--mono);letter-spacing:.1em;color:#89a493}
+.ai-state{font:7px var(--mono);letter-spacing:.08em;color:var(--green);border:1px solid #3c6840;padding:5px 7px;white-space:nowrap}
+.private-state{color:var(--amber);border-color:#765b2b}
+.ai-icon{font:27px var(--mono);color:var(--cyan);margin-top:23px;text-shadow:0 0 20px #48f0d244}
+.ai-project h3{font:600 22px var(--mono);letter-spacing:-.06em;margin:9px 0}
+.ai-project p{font-size:11px;line-height:1.9;color:#9aada0;margin:0 0 17px;max-width:520px}
+.ai-stack{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.ai-stack span{font-size:7px;padding:5px 7px}
+.ai-card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #20382a;padding-top:13px;margin-top:19px;font:8px var(--mono);color:#718879}
+.ai-card-foot a{color:var(--cyan);white-space:nowrap}
+.ai-card-foot a:hover{color:var(--green)}
+.ai-lock{color:#c5a45d;white-space:nowrap}
+.ai-toolbelt{margin-top:14px;padding:20px 23px;border:1px solid #294532;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#09120c}
+.ai-toolbelt .mono{font-size:8px;color:var(--green);letter-spacing:.13em}
+.ai-toolbelt p{font-size:11px;line-height:1.8;color:#9eafa3;margin:8px 0 0}
+.ai-toolbelt>a{font:9px var(--mono);letter-spacing:.07em;color:var(--cyan);white-space:nowrap}
+.ai-toolbelt>a:hover{color:var(--green)}
+@media(max-width:700px){.ai-intro{grid-template-columns:1fr;gap:12px;padding:23px}.ai-orbit{height:145px;width:145px}.ai-project-grid{grid-template-columns:1fr}.ai-project{min-height:0;padding:21px}.ai-toolbelt{align-items:flex-start;flex-direction:column;gap:14px}}
+@media(prefers-reduced-motion:reduce){.orbit-ring{animation:none}.ai-project,.ai-project:before{transition:none}}
 </style>
 </head>
 <body>
@@ -234,7 +275,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 <header class="site-header"><div class="wrap nav">
  <a class="brand" href="#top" aria-label="Subir Sutradhar home"><span class="brand-mark">S<span>/</span></span><span class="brand-copy"><strong>SUBIR SUTRADHAR</strong><small>IT SYSTEMS · DATA · PYTHON</small></span></a>
  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
- <nav class="navlinks" id="primary-navigation" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#work">PROJECTS</a><a href="#skills">SKILLS</a><a href="#journey">EXPERIENCE</a></nav>
+ <nav class="navlinks" id="primary-navigation" aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#work">PROJECTS</a><a href="#ai">AI SYSTEMS</a><a href="#skills">SKILLS</a><a href="#journey">EXPERIENCE</a></nav>
  <div class="navright"><span class="availability"><i class="dot"></i> OPEN TO WORK</span><a class="navcontact" href="#contact">CONTACT <span>↗</span></a></div>
  </div></header>
 <main id="top">
@@ -242,9 +283,9 @@ a,button{-webkit-tap-highlight-color:transparent}
  <div class="hero-copy">
   <div class="hero-kicker"><span class="live-dot"></span><span>GUWAHATI, INDIA</span><i></i><span>AVAILABLE FOR OPPORTUNITIES</span></div>
   <p class="hero-pretitle mono">HELLO, I'M SUBIR SUTRADHAR</p>
-  <h1>Python Developer.<br><em>Agentic AI Builder.</em><br>Systems thinker.</h1>
+  <h1>Python Developer.<br><em>Applied AI & Automation.</em><br>Systems thinker.</h1>
   <p class="hero-role">PYTHON DEVELOPMENT <b>/</b> AGENTIC AI <b>/</b> AUTOMATION <b>/</b> DATA</p>
-  <p class="intro">I build with Python, explore agentic AI and automate real workflows. I bring 10+ years of IT support and operations experience, with a practical focus on solving business problems.</p>
+  <p class="intro">I build Python applications, data workflows and practical AI-assisted systems. I bring 10+ years of IT support and operations experience, with a focus on making technology useful, understandable and reliable.</p>
   <div class="hero-actions"><a class="button" href="#work">VIEW SELECTED WORK <span>↘</span></a><a class="hero-secondary" href="#contact">CONTACT ME <span>↗</span></a></div><div class="quick-links"><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YOUTUBE ↗</a></div>
   <div class="hero-proof"><span><strong>10+</strong><small>YEARS IN IT</small></span><i></i><span><strong>PYTHON</strong><small>BUILDING & TEACHING</small></span><i></i><span><strong>MCA</strong><small>IN PROGRESS</small></span></div>
  </div>
@@ -284,19 +325,31 @@ a,button{-webkit-tap-highlight-color:transparent}
 <article class="project reveal delay1"><div class="project-head"><span class="project-type">AI · CONTENT RESEARCH</span><span class="project-no">05 / 09</span></div><h3>Content Intelligence Engine</h3><p>A research and production workflow that studies competitor coverage, identifies content opportunities and prepares an SEO/AIO/GEO strategy with a human-reviewable article draft.</p><div class="project-bottom"><div class="project-tags"><span>AI Workflows</span><span>Research</span><span>DOCX</span></div><a class="project-link" href="https://github.com/subircodz/Content_Intelligence_Engine" target="_blank" rel="noreferrer">VIEW PROJECT <span>↗</span></a></div></article>
 
 </div><p class="project-note">Also building CONVOMITRA, a private experimental agentic-AI communication assistant. <a href="https://github.com/subircodz" target="_blank" rel="noreferrer">Explore all repositories on GitHub ↗</a></p></div></section>
-<section id="skills"><div class="wrap"><div class="sectiontop reveal"><div><div class="section-index">03 / CAPABILITIES</div><h2 class="section-title">Build systems.<br><em>Understand the why.</em></h2></div><p class="section-intro">The tools I use across development, analytics and technical operations.</p></div>
+
+<section class="ai-section" id="ai"><div class="wrap">
+ <div class="sectiontop reveal"><div><div class="section-index">03 / APPLIED AI & INTELLIGENT SYSTEMS</div><h2 class="section-title">AI with a job<br><em>to actually do.</em></h2></div><p class="section-intro">I explore AI where it can solve a real workflow problem: research, communication, document processing and developer productivity. These are practical builds and experiments, not claims of AI research or model training.</p></div>
+ <div class="ai-intro reveal"><div class="ai-orbit" aria-hidden="true"><span class="orbit-ring ring-a"></span><span class="orbit-ring ring-b"></span><span class="orbit-core">AI</span><i class="orbit-node node-a"></i><i class="orbit-node node-b"></i><i class="orbit-node node-c"></i></div><div class="ai-intro-copy"><span class="mono">HOW I APPROACH AI</span><h3>Useful systems. Clear boundaries. Human control.</h3><p>Start with the workflow, choose the simplest useful model integration, validate the output, and keep consequential actions reviewable. I care about reliability and safeguards as much as the generated result.</p><div class="ai-principles"><span>CONTEXT</span><span>TOOL USE</span><span>VALIDATION</span><span>HUMAN REVIEW</span></div></div></div>
+ <div class="ai-project-grid">
+  <article class="ai-project reveal"><div class="ai-card-top"><span class="ai-label">01 / AGENTIC COMMUNICATION</span><span class="ai-state private-state">PRIVATE BUILD</span></div><div class="ai-icon">↗</div><h3>CONVOMITRA</h3><p>An experimental self-hosted communication assistant. It combines conversation context, owner-reviewed contact profiles and AI reply drafting, with message generation kept separate from guarded delivery.</p><div class="ai-stack"><span>Python</span><span>Node.js</span><span>SQLite</span><span>Ollama</span><span>NVIDIA API</span></div><div class="ai-card-foot"><span>Early development · Not production-ready</span><span class="ai-lock">PRIVATE REPOSITORY</span></div></article>
+  <article class="ai-project reveal delay1"><div class="ai-card-top"><span class="ai-label">02 / AI-ASSISTED RESEARCH</span><span class="ai-state">PUBLIC REPOSITORY</span></div><div class="ai-icon">⌁</div><h3>Content Intelligence Engine</h3><p>A research-to-content workflow that studies competitor coverage, identifies content opportunities and prepares a search strategy with a human-reviewable article draft.</p><div class="ai-stack"><span>Python</span><span>Research workflows</span><span>SEO / AIO / GEO</span><span>DOCX</span></div><div class="ai-card-foot"><span>Inspect implementation and documentation</span><a href="https://github.com/subircodz/Content_Intelligence_Engine" target="_blank" rel="noreferrer">SOURCE ↗</a></div></article>
+  <article class="ai-project reveal"><div class="ai-card-top"><span class="ai-label">03 / SEARCH INTELLIGENCE</span><span class="ai-state">PUBLIC REPOSITORY</span></div><div class="ai-icon">⌕</div><h3>SEO Intelligence Engine</h3><p>A self-hosted research and auditing platform for crawling, technical SEO checks, competitor analysis and AI-search visibility, with emphasis on evidence-backed findings.</p><div class="ai-stack"><span>Python</span><span>Crawling</span><span>Automation</span><span>AI-search research</span></div><div class="ai-card-foot"><span>Inspect implementation and documentation</span><a href="https://github.com/subircodz/seo-engine" target="_blank" rel="noreferrer">SOURCE ↗</a></div></article>
+  <article class="ai-project reveal delay1"><div class="ai-card-top"><span class="ai-label">04 / LANGUAGE & DOCUMENT WORKFLOW</span><span class="ai-state">PUBLIC REPOSITORY</span></div><div class="ai-icon">文</div><h3>Document Translator</h3><p>A DOCX translation application for six Indian languages using Google Cloud Translation, with protected-value handling and document validation before delivery.</p><div class="ai-stack"><span>Python</span><span>FastAPI</span><span>DOCX</span><span>Translation API</span></div><div class="ai-card-foot"><span>Validation reports included</span><a href="https://github.com/subircodz/document_translator" target="_blank" rel="noreferrer">SOURCE ↗</a></div></article>
+ </div>
+ <div class="ai-toolbelt reveal"><div><span class="mono">CURRENT AI TOOLBELT</span><p>Model APIs · Ollama · local LLM experiments · prompt design · structured outputs · tool orchestration · API integration · evaluation through testing</p></div><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">EXPLORE GITHUB <span>↗</span></a></div>
+</div></section>
+<section id="skills"><div class="wrap"><div class="sectiontop reveal"><div><div class="section-index">04 / CAPABILITIES</div><h2 class="section-title">Build systems.<br><em>Understand the why.</em></h2></div><p class="section-intro">The tools I use across development, analytics and technical operations.</p></div>
 <div class="skills-grid"><article class="skillbox reveal"><div class="mono">01 / DATA</div><h3>Analytics</h3><p>SQL · Python · Pandas · NumPy · Matplotlib · data cleaning · validation · exploratory analysis · business reporting</p></article><article class="skillbox reveal delay1"><div class="mono">02 / BUILD</div><h3>Python & APIs</h3><p>Python · FastAPI · SQLite · REST APIs · Postman · pytest · modular code · document workflows</p></article><article class="skillbox reveal delay2"><div class="mono">03 / OPERATE</div><h3>IT operations</h3><p>L1–L3 support · CRM/ERP · Active Directory · DNS/DHCP · VPN · TCP/IP · VLAN · Jira · ticketing systems</p></article><article class="skillbox reveal delay3"><div class="mono">04 / EXPLORE</div><h3>Agentic AI & Automation</h3><p>LLM integrations · tool-using agents · multi-step workflows · local models · API orchestration · human-in-the-loop controls · automation experiments</p></article></div></div></section>
-<section id="journey"><div class="wrap"><div class="sectiontop reveal"><div><div class="section-index">04 / EXPERIENCE & DIRECTION</div><h2 class="section-title">A career built<br>by solving things.</h2></div><p class="section-intro">A decade in IT operations, now expanding into software, data and applied AI.</p></div>
+<section id="journey"><div class="wrap"><div class="sectiontop reveal"><div><div class="section-index">05 / EXPERIENCE & DIRECTION</div><h2 class="section-title">A career built<br>by solving things.</h2></div><p class="section-intro">A decade in IT operations, now expanding into software, data and applied AI.</p></div>
 <div class="path reveal"><div class="path-time">10+ YEARS / FOUNDATION</div><div><h3>IT support & technical operations</h3><p>Technical support across users, business applications and infrastructure. Experience with troubleshooting, CRM/ERP workflows, operational reporting and structured issue resolution.</p></div></div>
 <div class="path reveal"><div class="path-time">PROJECT WORK / NOW</div><div><h3>Data analytics & Python development</h3><p>Building portfolio projects around data preparation, validation, analysis, APIs and repeatable workflows. Focusing on clear project structure and evidence-backed outcomes.</p></div></div>
 <div class="path reveal"><div class="path-time">CURRENT</div><div><h3>MCA studies & Python instruction</h3><p>Continuing postgraduate study while teaching Python fundamentals to beginners through hands-on examples and problem-solving.</p></div></div>
 <div class="path reveal"><div class="path-time">NEXT CHAPTER</div><div><h3>Data, automation & applied AI roles</h3><p>Looking to bring operational experience and growing technical depth into a team working on analytics, data operations, Python automation or practical AI systems.</p></div></div>
 </div></section>
-<section id="contact" style="border-bottom:0;padding-bottom:75px"><div class="wrap"><div class="contact-panel reveal"><div><div class="section-index mono">05 / START A CONVERSATION</div><h2>Let's make<br>work better.</h2><p>Open to Python, data analytics, data operations, automation and technical support opportunities, including remote roles. Reach me through any channel below.</p></div><div class="contact-buttons"><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YOUTUBE <span>↗</span></a></div></div></div></section>
+<section id="contact" style="border-bottom:0;padding-bottom:75px"><div class="wrap"><div class="contact-panel reveal"><div><div class="section-index mono">06 / START A CONVERSATION</div><h2>Let's make<br>work better.</h2><p>Open to Python, data analytics, data operations, automation and technical support opportunities, including remote roles. Reach me through any channel below.</p></div><div class="contact-buttons"><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YOUTUBE <span>↗</span></a></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
  <div class="footer-main"><div class="footer-identity"><a class="brand footer-brand" href="#top"><span class="brand-mark">S<span>/</span></span><span class="brand-copy"><strong>SUBIR SUTRADHAR</strong><small>IT SYSTEMS · DATA · PYTHON</small></span></a><p>Breaking down complex problems.<br>Building practical, useful solutions.</p></div>
- <div class="footer-links"><div class="footer-label">EXPLORE</div><a href="#about">About me</a><a href="#work">Selected projects</a><a href="#skills">Technical skills</a><a href="#journey">Experience</a></div>
+ <div class="footer-links"><div class="footer-label">EXPLORE</div><a href="#about">About me</a><a href="#work">Selected projects</a><a href="#ai">AI systems</a><a href="#skills">Technical skills</a><a href="#journey">Experience</a></div>
  <div class="footer-links"><div class="footer-label">FIND ME ONLINE</div><a href="https://github.com/subircodz" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/subir-sutradhar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://youtube.com/@ssutradhar35" target="_blank" rel="noreferrer">YouTube ↗</a><a href="#contact">Get in touch ↗</a></div>
  <a class="footer-top" href="#top"><span>↑</span><small>BACK TO<br>TOP</small></a></div>
  <div class="footer-bottom"><span>© <span id="year">2026</span> SUBIR SUTRADHAR. ALL RIGHTS RESERVED.</span><span class="footer-credit">DEVELOPED BY <strong>SUBIR SUTRADHAR</strong></span><span class="footer-location">MADE IN GUWAHATI, INDIA <b>◆</b></span></div>
